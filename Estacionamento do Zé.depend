@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1742258585 source:c:\users\mathe\onedrive\desktop\c\trabalho 1 2025\estacionamento do zé\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1741821431 source:c:\users\mathe\onedrive\desktop\c\trabalho 1 2025\estacionamento do zé\est.c
+
+1741822167 source:c:\users\mathe\onedrive\desktop\c\trabalho 1 2025\estacionamento do zé\menu.c
+
+1742781635 source:c:\users\mathe\onedrive\desktop\unifucamp\c\trabalho 1 2025\estacionamento do zé em pilha\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
